@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Adele Pharmacare - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="topnav" id="myTopnav">
+
+    <!-- LOGO + COMPANY NAME -->
+    <a href="#" class="logo">
+      <img src="lab1.jpg" alt="Logo">
+      <span class="logo-text">Adele Pharmaceutical Company</span>
+    </a>
+
+    <!-- NAVIGATION LINKS -->
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html">Products</a>
+    <a href="research.html">R&D</a>
+    <a href="contact.html">Contact</a>
+
+    <!-- MOBILE ICON -->
+    <a href="javascript:void(0);" class="icon" onclick="myFunction()">&#9776;</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- SECTION 1: HERO -->
+  <section class="hero">
+    <h1>Quality Medicines for a Healthier Life</h1>
+    <p>We manufacture safe and effective pharmaceutical products.</p>
+
+    <img src="logo.jpg" alt="PharmaCare image" class="hero-img">
+    <img src="lab2.jpg" alt="PharmaCare image" class="hero-img">
+  </section>
+
+  <!-- SECTION 2: FEATURES -->
+  <section class="features">
+    <h2>Why Choose Us</h2>
+
+    <article>
+      <h3>Quality</h3>
+      <p>Internationally certified manufacturing standards.</p>
+    </article>
+
+    <article>
+      <h3>Innovation</h3>
+      <p>Advanced research and modern technologies.</p>
+    </article>
+
+    <article>
+      <h3>Safety</h3>
+      <p>Guaranteed safe products for consumers.</p>
+    </article>
+  </section>
+
+  <!-- SECTION 3: PRODUCT TABLE -->
+  <section class="products-table">
+    <h2>Our Top Products</h2>
+
+    <table border="1" cellpadding="8">
+      <thead>
+        <tr>
+          <th>Product Name</th>
+          <th>Category</th>
+          <th>Dosage</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Paracetamol</td>
+          <td>Pain Relief</td>
+          <td>500mg</td>
+        </tr>
+
+        <tr>
+          <td>Amoxicillin</td>
+          <td>Antibiotic</td>
+          <td>250mg</td>
+        </tr>
+
+        <tr>
+          <td>Cough Syrup</td>
+          <td>Cold & Flu</td>
+          <td>100ml</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECTION 4: SERVICES -->
+  <section class="services">
+    <h2>Our Services</h2>
+
+    <ul>
+      <li>Manufacturing & Distribution</li>
+      <li>Drug Research & Development</li>
+      <li>Quality Laboratory Testing</li>
+      <li>Customer Support</li>
+    </ul>
+  </section>
+
+  <!-- SECTION 5: COMPANY VALUES -->
+  <section class="values">
+    <h2>Company Values</h2>
+
+    <ol>
+      <li>Integrity</li>
+      <li>Commitment to Quality</li>
+      <li>Patient Safety First</li>
+      <li>Innovation & Progress</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 Adele Pharmacare Ltd.</p>
+</footer>
+
+<!-- Navbar Script -->
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+
+</body>
+</html>
